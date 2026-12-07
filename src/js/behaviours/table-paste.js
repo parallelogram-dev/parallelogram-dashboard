@@ -1,6 +1,6 @@
 import { TableSort } from './table-sort.js';
 import { escapeHtml } from '../util/dom.js';
-
+import { init } from '../index.js';
 /**
  * Pasting a block copied from a spreadsheet into an editable table.
  *

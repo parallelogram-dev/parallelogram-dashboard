@@ -11,6 +11,12 @@ section can be taken with a version bump and a rebuild.
 
 ## [Unreleased]
 
+### Fixed
+
+- `TablePaste` adds rows again: pasting lines as new rows, or past the last row, threw
+  `init is not defined` once the behaviours moved into `src/js`. The new rows are enhanced with
+  `init()` as before.
+
 ## [0.1.17] - 2026-11-25
 
 ### Added
