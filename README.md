@@ -14,6 +14,9 @@ npm run build
 # Watch for changes during development
 npm run watch
 
+# Run the behaviours' tests (Vitest, in jsdom)
+npm test
+
 # Serve the demo pages at http://localhost:8080 (no caching, so edits show on reload)
 npm run serve
 ```

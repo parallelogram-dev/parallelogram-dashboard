@@ -35,6 +35,8 @@ jobs:
 
       - run: npm run playground:check
 
+      - run: npm test
+
       # Pull requests stop here: the build and checks are the CI result
       - if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
